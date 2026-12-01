@@ -2,7 +2,7 @@
 
 Code and benchmark data for validating a multiscale, fibre-type-specific Hill-type neuromuscular actuator against experimental motor-unit and whole-muscle force measurements.
 
-This repository accompanies the manuscript:
+This repository is related to the manuscript:
 
 **Validation of a multiscale Hill-type actuator against comprehensive benchmarks of motor unit and muscle force measurements**  
 Andrea Sgarzi, Arnault H. Caillet, Matthew Millard, Sven Weidner, Nicos Haralabidis, Theo Meranger, Bart Bolsterlee, Dario Farina, Nigel H. Lovell, Luca Modenese
@@ -111,7 +111,7 @@ Motor-unit benchmarks test the model at the single-MU scale under isometric stim
 
 ![Motor-unit benchmark summary](benchmark_Figures/Fig%205.png)
 
-Data sources include Burke et al. for cat motor-unit physiology and Celichowski et al. for rat/cat motor-unit tetani. The benchmark summary compares experimental and simulated twitch, unfused tetanic, and fused tetanic responses, including simulations with and without sag for fast units.
+Data sources include Burke et al. (1973) for cat motor-unit physiology and Celichowski et al. (1999) for rat/cat motor-unit tetani. The benchmark summary compares experimental and simulated twitch, unfused tetanic, and fused tetanic responses, including simulations with and without sag for fast units.
 
 ### Slow Muscle Benchmarks
 
@@ -123,7 +123,7 @@ The `slow_isof` and `slow_dyn1` data are derived from the OpenSim Muscle benchma
 
 ![Slow length benchmark summary](benchmark_Figures/Fig%207.png)
 
-The `slow_isol` benchmark tests force-length behaviour at different fixed muscle lengths and stimulation frequencies. These traces are based on the slow-muscle activation dynamics benchmark of Kim et al. (2015), building on the Perreault/Sandercock experimental framework.
+The `slow_isol` benchmark tests force-length behaviour at different fixed muscle lengths and stimulation frequencies. These traces are based on the slow-muscle activation dynamics benchmark of Kim et al. (2015), building on the Perreault et al. (2003) experimental framework.
 
 ![Slow dynamic benchmark summary](benchmark_Figures/Fig%208.png)
 
@@ -176,10 +176,10 @@ Important source notes:
 - `slow_isof`, `slow_dyn1`, and `slow_dyn2` were obtained from the OpenSim Muscle benchmark resources hosted at <https://simtk.org/projects/opensim_muscle>, associated with Millard et al. (2013).
 - `slow_isof` and `slow_dyn1` trace back to Perreault et al. (2003).
 - `slow_dyn2` traces back to Krylow and Sandercock (1997).
-- `slow_isol` follows Kim et al. (2015), based on the Perreault/Sandercock slow soleus benchmark context.
+- `slow_isol` follows Kim et al. (2015), based on the Perreault et al. (2003) slow soleus benchmark context.
 - `fast_dyn` uses Brown, Cheng, and Loeb (1999).
-- `MU` benchmarks use motor-unit data from Burke et al. and Celichowski et al.
-- `Ca_transients` uses digitized calcium transient data from Baylor/Hollingworth and Rincon/Calderon-related datasets as described in the manuscript.
+- `MU` benchmarks use motor-unit data from Burke et al. (1973) and Celichowski et al. (1999).
+- `Ca_transients` uses digitized calcium transient data from Baylor/Hollingworth (1996) and Rincon/Calderon (2014)-related datasets as described in the manuscript.
 
 ## Saved Results
 

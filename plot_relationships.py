@@ -161,10 +161,10 @@ for j, eps0 in enumerate(eps0_vals):
         eps_T * 100,
         f_T[:, j],
         color=cg_green[j],
-        label=rf'$\epsilon_0^{{CE}}$ = {eps0*100:.1f}%'
+        label=rf'$\epsilon_0^{{SE}}$ = {eps0*100:.1f}%'
     )
-ax.set_xlabel(r'$\epsilon^{CE}$ [%]', fontsize=13)
-ax.set_ylabel(r'$\overline{F}^{T}$', fontsize=13)
+ax.set_xlabel(r'$\epsilon^{SE}$ [%]', fontsize=13)
+ax.set_ylabel(r'$\overline{F}^{SE}$', fontsize=13)
 ax.set_title('SE', fontweight='bold')
 #ax.grid(True)
 ax.legend(fontsize=10)
@@ -173,7 +173,7 @@ ax.legend(fontsize=10)
 ax = axs[0, 0]
 ax.plot(l_M_PE, f_PE, color='#7a1fa2', linewidth=2)
 ax.set_xlabel(r'$\overline{L}^{M}$', fontsize=13)
-ax.set_ylabel(r'$\overline{F}_{PE}$', fontsize=13)
+ax.set_ylabel(r'$\overline{F}^{PE}$', fontsize=13)
 ax.set_title('PE', fontweight='bold')
 ax.set_xlim(0.8, 1.8)
 ax.set_ylim(-0.1, 2.2)
