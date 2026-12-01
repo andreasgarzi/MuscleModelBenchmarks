@@ -199,4 +199,4 @@ The NumPy arrays under `benchmark_Results/` are tracked so that the summary figu
 
 ## Citation
 
-If you use this code or benchmark dataset, please cite the associated manuscript once published. Until publication, cite this repository together with the relevant source datasets listed above.
+If you use this code or benchmark dataset, please cite the associated manuscript once published. Until publication, cite this repository together with the paper preprint (https://doi.org/10.64898/2026.06.15.732276) and the relevant source datasets listed above.
